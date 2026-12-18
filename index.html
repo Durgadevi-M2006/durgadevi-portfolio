@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Durgadevi M — Final-year B.E. Computer Science and Engineering student at Ramco Institute of Technology, aspiring Java and Software Developer."
+  />
+  <title>Durgadevi M | Java &amp; Software Developer Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 Free Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessible Skip Navigation Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Ambient Background Glows -->
+  <div class="bg-orb bg-orb--primary" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--secondary" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Durgadevi M Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Durgadevi<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#credentials" class="nav-link">Credentials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Toggle Dark / Light Theme"
+        >
+          <i class="fa-solid fa-sun theme-icon-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon theme-icon-moon" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO / HOME SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.E. CSE &bull; Class of 2027 &bull; Open to Software &amp; Java Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Durgadevi M</span>
+          </h1>
+
+          <p class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typingText" class="typing-text">Aspiring Java Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            Final-year Computer Science and Engineering student at
+            <strong>Ramco Institute of Technology</strong> (CGPA: 8.56).
+            Aspiring Java Developer passionate about software development,
+            problem-solving, and building efficient applications.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              href="#resume-placeholder"
+              id="downloadResumeBtn"
+              class="btn btn-primary"
+              data-placeholder-action="resume"
+            >
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Developer Profiles">
+            <a
+              href="https://www.linkedin.com/in/durgadevi-m-16bab0290/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn Profile"
+            >
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://github.com/Durgadevi-M2006"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub Profile"
+            >
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.hackerrank.com/profile/durgadevim958"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="HackerRank Profile"
+            >
+              <i class="fa-brands fa-hackerrank" aria-hidden="true"></i>
+              <span>HackerRank</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Developer-Themed Visual & Profile Illustration -->
+        <div class="hero-visual reveal" data-delay="150">
+          <div class="developer-card">
+            <div class="developer-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <span class="file-tab">DeveloperProfile.java</span>
+            </div>
+
+            <div class="developer-card__illustration">
+              <!-- Clean Custom Developer SVG Illustration -->
+              <svg
+                class="dev-svg"
+                viewBox="0 0 320 175"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Stylized developer workstation illustration"
+              >
+                <defs>
+                  <linearGradient id="screenGrad" x1="0" y1="0" x2="320" y2="175" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.18" />
+                  </linearGradient>
+                  <linearGradient id="accentGrad" x1="40" y1="20" x2="280" y2="155" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#818CF8" />
+                    <stop offset="100%" stop-color="#38BDF8" />
+                  </linearGradient>
+                </defs>
+                <!-- Glow Backdrop -->
+                <rect x="20" y="12" width="280" height="150" rx="16" fill="url(#screenGrad)" stroke="url(#accentGrad)" stroke-opacity="0.4" stroke-width="1.5" />
+                <!-- Monitor Stand -->
+                <path d="M140 162H180L188 172H132L140 162Z" fill="#6366F1" fill-opacity="0.45" />
+                <!-- Code Window Bars -->
+                <rect x="42" y="30" width="90" height="8" rx="4" fill="#818CF8" fill-opacity="0.85" />
+                <rect x="42" y="50" width="145" height="6" rx="3" fill="#38BDF8" fill-opacity="0.6" />
+                <rect x="58" y="66" width="110" height="6" rx="3" fill="#A78BFA" fill-opacity="0.7" />
+                <rect x="58" y="82" width="150" height="6" rx="3" fill="#94A3B8" fill-opacity="0.55" />
+                <rect x="58" y="98" width="95" height="6" rx="3" fill="#34D399" fill-opacity="0.7" />
+                <rect x="42" y="114" width="60" height="6" rx="3" fill="#818CF8" fill-opacity="0.75" />
+                <!-- Floating Avatar / Node -->
+                <circle cx="246" cy="76" r="30" fill="#1E1B4B" stroke="url(#accentGrad)" stroke-width="2" />
+                <circle cx="246" cy="67" r="10" fill="url(#accentGrad)" />
+                <path d="M227 94C229.5 84.5 237 80 246 80C255 80 262.5 84.5 265 94" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round" />
+                <!-- Floating Gear / Brackets -->
+                <text x="231" y="135" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">{ DM }</text>
+              </svg>
+            </div>
+
+            <pre class="code-snippet"><code><span class="kw">public class</span> <span class="cls">DurgadeviM</span> {
+  <span class="kw">String</span> role   = <span class="str">"Aspiring Java Developer"</span>;
+  <span class="kw">String</span> degree = <span class="str">"B.E. CSE (2027)"</span>;
+  <span class="kw">double</span> cgpa   = <span class="num">8.56</span>;
+  <span class="kw">String</span> focus  = <span class="str">"Clean Code &amp; DSA"</span>;
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Academic Background &amp; Engineering Focus</h2>
+          <p class="section-subtitle">
+            Building reliable software foundations through object-oriented design, algorithms, and hands-on projects.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <h3>Hello! I'm Durgadevi M</h3>
+            <p>
+              I am a final-year <strong>B.E. Computer Science and Engineering</strong> student at
+              <strong>Ramco Institute of Technology</strong>, graduating in <strong>2027</strong>
+              with a current <strong>CGPA of 8.56</strong>.
+            </p>
+            <p>
+              As an aspiring <strong>Java Developer</strong>, I enjoy translating real-world problems into
+              structured, maintainable applications. My core strengths lie in object-oriented programming,
+              data structures and algorithms, and database management, complemented by full-stack web
+              development experience and an internship exploring AI compilers and kernels.
+            </p>
+            <p>
+              Through consistent coding practice—including the 160-Day GeeksforGeeks DSA Challenge—and
+              collaborative hackathons, I continuously sharpen my problem-solving mindset and stay eager
+              to learn modern software engineering technologies.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal" data-delay="120">
+            <article class="stat-card card">
+              <div class="stat-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+              <div>
+                <span class="stat-label">Degree</span>
+                <h3 class="stat-value">B.E. Computer Science &amp; Engineering</h3>
+              </div>
+            </article>
+
+            <article class="stat-card card">
+              <div class="stat-icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></div>
+              <div>
+                <span class="stat-label">Institution</span>
+                <h3 class="stat-value">Ramco Institute of Technology</h3>
+              </div>
+            </article>
+
+            <div class="stat-row-2">
+              <article class="stat-card card">
+                <div class="stat-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">Graduation</span>
+                  <h3 class="stat-value">2027</h3>
+                </div>
+              </article>
+
+              <article class="stat-card card">
+                <div class="stat-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <div>
+                  <span class="stat-label">CGPA</span>
+                  <h3 class="stat-value">8.56</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title">Technologies &amp; Core Foundations</h2>
+          <p class="section-subtitle">
+            Organized across programming languages, web technologies, databases, computer science fundamentals, and developer tooling.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <article class="skill-card card reveal">
+            <div class="skill-card__header">
+              <span class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><i class="fa-brands fa-java" aria-hidden="true"></i> Java</li>
+              <li class="skill-pill"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</li>
+              <li class="skill-pill"><i class="fa-solid fa-terminal" aria-hidden="true"></i> C</li>
+            </ul>
+          </article>
+
+          <!-- Frontend -->
+          <article class="skill-card card reveal" data-delay="60">
+            <div class="skill-card__header">
+              <span class="skill-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</li>
+              <li class="skill-pill"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</li>
+              <li class="skill-pill"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card card reveal" data-delay="120">
+            <div class="skill-card__header">
+              <span class="skill-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><i class="fa-solid fa-table" aria-hidden="true"></i> MySQL</li>
+              <li class="skill-pill"><i class="fa-solid fa-leaf" aria-hidden="true"></i> MongoDB</li>
+              <li class="skill-pill"><i class="fa-solid fa-server" aria-hidden="true"></i> DBMS</li>
+            </ul>
+          </article>
+
+          <!-- Core Concepts -->
+          <article class="skill-card card reveal" data-delay="180">
+            <div class="skill-card__header">
+              <span class="skill-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></span>
+              <h3>Core Concepts</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> OOP</li>
+              <li class="skill-pill"><i class="fa-solid fa-sitemap" aria-hidden="true"></i> Data Structures and Algorithms</li>
+              <li class="skill-pill"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i> SQL</li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card card reveal" data-delay="240">
+            <div class="skill-card__header">
+              <span class="skill-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-pill"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</li>
+              <li class="skill-pill"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</li>
+              <li class="skill-pill"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERNSHIP EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Internship Experience</span>
+          <h2 class="section-title">Industry Exposure</h2>
+          <p class="section-subtitle">
+            Hands-on engineering experience applying modern backend and AI systems concepts.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-role">Internship Trainee</span>
+                <h3 class="timeline-company">Ecrio India Pvt. Ltd.</h3>
+              </div>
+              <span class="timeline-duration">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                04 August 2026 &ndash; 14 September 2026
+              </span>
+            </div>
+
+            <div class="timeline-project">
+              <h4>
+                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+                Project: AI Compiler and Kernel Playground
+              </h4>
+              <p>
+                Worked on an interactive <strong>AI Compiler and Kernel Playground</strong> designed to explore
+                low-level AI execution and compilation workflows. Investigated <strong>Mojo</strong> kernels
+                and <strong>MAX</strong> runtime concepts alongside <strong>Python</strong> and
+                <strong>FastAPI</strong> services to inspect, test, and understand kernel optimization workflows
+                in a structured playground environment.
+              </p>
+            </div>
+
+            <div class="tag-group" aria-label="Technologies used during internship">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Mojo</span>
+              <span class="tech-tag">MAX</span>
+              <span class="tech-tag">FastAPI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Engineering Work</h2>
+          <p class="section-subtitle">
+            Academic, hackathon, and internship projects spanning Java OOP, MERN full-stack, web development, and AI systems.
+          </p>
+        </div>
+
+        <!-- Project Category Filter Bar -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by technology category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="java">Java</button>
+          <button type="button" class="filter-btn" data-filter="ai">Python &amp; AI</button>
+          <button type="button" class="filter-btn" data-filter="mern">MERN Stack</button>
+          <button type="button" class="filter-btn" data-filter="web">Web / Frontend</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal" data-category="ai">
+            <div class="project-card__top">
+              <span class="project-badge">AI Systems &amp; Backend</span>
+              <i class="fa-solid fa-microchip project-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="project-title">AI Compiler and Kernel Playground</h3>
+            <p class="project-desc">
+              A playground environment to explore Mojo kernels, MLIR concepts, and AI optimization workflows,
+              backed by FastAPI endpoints for structured experimentation.
+            </p>
+            <div class="tag-group">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Mojo</span>
+              <span class="tech-tag">MAX</span>
+              <span class="tech-tag">FastAPI</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="#github-placeholder-ai-compiler"
+                class="project-link"
+                data-placeholder-link="GitHub Repository (AI Compiler and Kernel Playground)"
+                title="Placeholder: Add GitHub repository URL"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub (Placeholder)</span>
+              </a>
+              <a
+                href="#demo-placeholder-ai-compiler"
+                class="project-link project-link--demo"
+                data-placeholder-link="Live Demo (AI Compiler and Kernel Playground)"
+                title="Placeholder: Add Live Demo URL"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo (Placeholder)</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal" data-category="mern" data-delay="80">
+            <div class="project-card__top">
+              <span class="project-badge">Full-Stack MERN</span>
+              <i class="fa-solid fa-car-side project-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="project-title">Vehicle Rental Management System</h3>
+            <p class="project-desc">
+              A complete MERN stack web application featuring user authentication, vehicle search,
+              booking management, date availability checks, simulated payment, booking history, and an admin panel.
+            </p>
+            <div class="tag-group">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Node.js</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="#github-placeholder-vehicle-rental"
+                class="project-link"
+                data-placeholder-link="GitHub Repository (Vehicle Rental Management System)"
+                title="Placeholder: Add GitHub repository URL"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub (Placeholder)</span>
+              </a>
+              <a
+                href="#demo-placeholder-vehicle-rental"
+                class="project-link project-link--demo"
+                data-placeholder-link="Live Demo (Vehicle Rental Management System)"
+                title="Placeholder: Add Live Demo URL"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo (Placeholder)</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal" data-category="web" data-delay="160">
+            <div class="project-card__top">
+              <span class="project-badge project-badge--award">
+                <i class="fa-solid fa-trophy" aria-hidden="true"></i> 2nd Prize &bull; Hackathon
+              </span>
+              <i class="fa-solid fa-heart-pulse project-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="project-title">Healthy Diet Recommendation Website</h3>
+            <p class="project-desc">
+              Team-based hackathon project that recommends healthy diet plans based on user weight and height.
+              <strong>My Contribution:</strong> Frontend development. Won Second Prize in the National Web Development Hackathon.
+            </p>
+            <div class="tag-group">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">PHP</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="#github-placeholder-healthy-diet"
+                class="project-link"
+                data-placeholder-link="GitHub Repository (Healthy Diet Recommendation Website)"
+                title="Placeholder: Add GitHub repository URL"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub (Placeholder)</span>
+              </a>
+              <a
+                href="#demo-placeholder-healthy-diet"
+                class="project-link project-link--demo"
+                data-placeholder-link="Live Demo (Healthy Diet Recommendation Website)"
+                title="Placeholder: Add Live Demo URL"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo (Placeholder)</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal" data-category="java" data-delay="240">
+            <div class="project-card__top">
+              <span class="project-badge">Java &amp; OOP</span>
+              <i class="fa-solid fa-plane-departure project-icon" aria-hidden="true"></i>
+            </div>
+            <h3 class="project-title">Java Airline Reservation System</h3>
+            <p class="project-desc">
+              A structured Java application demonstrating core object-oriented programming principles,
+              supporting flight reservation workflows and passenger management.
+            </p>
+            <div class="tag-group">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">OOP</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="#github-placeholder-airline-system"
+                class="project-link"
+                data-placeholder-link="GitHub Repository (Java Airline Reservation System)"
+                title="Placeholder: Add GitHub repository URL"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub (Placeholder)</span>
+              </a>
+              <a
+                href="#demo-placeholder-airline-system"
+                class="project-link project-link--demo"
+                data-placeholder-link="Live Demo (Java Airline Reservation System)"
+                title="Placeholder: Add Live Demo URL"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <span>Live Demo (Placeholder)</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS, WORKSHOPS & ACHIEVEMENTS ==================== -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials &amp; Recognition</span>
+          <h2 class="section-title">Certifications, Workshops &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Continuous learning, technical workshops, coding challenges, and competition milestones.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Certifications -->
+          <div class="credential-column card reveal">
+            <div class="column-header">
+              <span class="column-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+              <h3>Certifications</h3>
+            </div>
+            <ul class="credential-list">
+              <li>
+                <strong>Cloud Computing</strong>
+                <span>NPTEL, IIT Kharagpur &bull; Elite + Silver (82%)</span>
+              </li>
+              <li>
+                <strong>Introduction to IoT</strong>
+                <span>NPTEL, IIT Kharagpur &bull; 80%</span>
+              </li>
+              <li>
+                <strong>Computer Vision</strong>
+                <span class="muted-note">Issuing platform placeholder</span>
+              </li>
+              <li>
+                <strong>Machine Learning</strong>
+                <span class="muted-note">Issuing platform placeholder</span>
+              </li>
+              <li>
+                <strong>Python for Data Science</strong>
+                <span class="muted-note">Issuing platform placeholder</span>
+              </li>
+              <li>
+                <strong>DBMS</strong>
+                <span class="muted-note">Issuing platform placeholder</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Workshops -->
+          <div class="credential-column card reveal" data-delay="100">
+            <div class="column-header">
+              <span class="column-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span>
+              <h3>Workshops</h3>
+            </div>
+            <ul class="credential-list">
+              <li>
+                <strong>VR Application Development</strong>
+                <span>Sastra University</span>
+              </li>
+              <li>
+                <strong>Systems for LLMs</strong>
+                <span>IBM PALS Workshop</span>
+              </li>
+              <li>
+                <strong>Generative AI Workshop</strong>
+                <span>Ramco Institute of Technology</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Achievements -->
+          <div class="credential-column card reveal" data-delay="200">
+            <div class="column-header">
+              <span class="column-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></span>
+              <h3>Achievements</h3>
+            </div>
+            <ul class="credential-list">
+              <li>
+                <strong>Second Prize</strong>
+                <span>National Web Development Hackathon</span>
+              </li>
+              <li>
+                <strong>First Prize</strong>
+                <span>HINT HUNT</span>
+              </li>
+              <li>
+                <strong>Second Prize</strong>
+                <span>BIOSCOPE</span>
+              </li>
+              <li>
+                <strong>160-Day GeeksforGeeks DSA Challenge</strong>
+                <span>Consistent Data Structures &amp; Algorithms practice</span>
+              </li>
+              <li>
+                <strong>Coding Ninjas Ninja Slayground</strong>
+                <span>Level 3</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Open to campus placement opportunities, internships, and software development collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Links -->
+          <div class="contact-info card reveal">
+            <h3>Connect With Me</h3>
+            <p>
+              Feel free to reach out through my developer profiles or use the contact form to validate
+              and prepare a message.
+            </p>
+
+            <ul class="contact-links">
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">Email (Placeholder)</span>
+                  <span class="contact-value">your.email@example.com</span>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/durgadevi-m-16bab0290/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value link-hover"
+                  >
+                    linkedin.com/in/durgadevi-m-16bab0290
+                  </a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/Durgadevi-M2006"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value link-hover"
+                  >
+                    github.com/Durgadevi-M2006
+                  </a>
+                </div>
+              </li>
+
+              <li>
+                <span class="contact-icon"><i class="fa-brands fa-hackerrank" aria-hidden="true"></i></span>
+                <div>
+                  <span class="contact-label">HackerRank</span>
+                  <a
+                    href="https://www.hackerrank.com/profile/durgadevim958"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value link-hover"
+                  >
+                    hackerrank.com/profile/durgadevim958
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Validated Contact Form (Client-Side Only) -->
+          <form id="contactForm" class="contact-form card reveal" data-delay="120" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span class="required">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="e.g., Campus Placement / Java Developer Opportunity"
+                required
+              />
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span>Validate &amp; Preview Message</span>
+            </button>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear">2026</span> Durgadevi M. All rights reserved.</p>
+      <p class="footer-note">B.E. CSE &bull; Ramco Institute of Technology &bull; Class of 2027</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Non-blocking Toast Notification for Placeholder Links -->
+  <div id="toastNotification" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
